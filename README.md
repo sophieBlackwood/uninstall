@@ -4,6 +4,7 @@ I probably don't need to introduce myself, but it's me, Brooklyn.
 
 If you are here, you probably know how to read code and want to look into it.
 If you aren't here for that reason, and simply want to see the website, this is the link: https://sophieblackwood.github.io/uninstall/index.html
+
 Now for those of you here to inspect my code, I'd ask that you don't.
 I have included letters of sorts to those who have been some of the biggest people in my life, and I want them to be personal.
 This is why I included a password lock, and hopefully the questions are easy enough to figure out. 
