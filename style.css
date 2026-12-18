@@ -113,15 +113,22 @@ nav a:hover {
     gap: 2rem;
 }
 
-/* hero */
+/* hero with responsive background image */
 .hero {
     min-height: 78vh;
+    min-height: 78svh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
     padding: 7rem 2rem 3rem;
+    background-image:
+        linear-gradient(to bottom, rgba(16, 14, 13, 0.45), rgba(16, 14, 13, 0.95)),
+        url("hero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .hero p {
@@ -130,6 +137,7 @@ nav a:hover {
     font-size: 1.25rem;
     max-width: 520px;
     margin-top: 0.75rem;
+    color: var(--text);
 }
 
 /* sections */
@@ -332,6 +340,10 @@ footer p {
 @media (max-width: 750px) {
     nav { padding: 1rem 1.25rem; }
     .nav-links { gap: 1.25rem; }
+    .hero {
+        min-height: 62svh;
+        padding: 5.5rem 1.5rem 2.5rem;
+    }
     .reason {
         flex-direction: column;
         text-align: center;
